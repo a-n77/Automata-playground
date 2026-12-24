@@ -1,2 +1,2 @@
 # Automata-playground
-A fast, interactive cellular automata playground with multiple rule sets (Game of Life, Wireworld, Langton's Ant, Brian's Brain, and more), smooth UI effects, and built-in presets — ready to host on GitHub Pages.
+Automata Playground is a high-performance cellular automata simulator built with vanilla JavaScript and HTML5 Canvas. Draw, simulate, and explore emergent patterns across 8 rule sets including Conway's Game of Life, HighLife, Day & Night, Wireworld, Langton's Ant, Brian's Brain, Seeds, and Maze. Features customizable brushes, color schemes, particle trails, adjustable speed, presets, and a responsive glassmorphism UI
